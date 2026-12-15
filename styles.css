@@ -1024,3 +1024,21 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+.brand__logo,
+.service-band__logo {
+  display: block;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.brand__logo {
+  width: 44px;
+  height: 44px;
+}
+
+.brand--footer .brand__logo {
+  width: 36px;
+  height: 36px;
+}
